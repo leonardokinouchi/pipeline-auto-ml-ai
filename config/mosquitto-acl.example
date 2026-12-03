@@ -1,0 +1,9 @@
+user conic-collector
+topic read conic/production/measurements
+topic read conic/test/measurements
+
+user esp32
+topic write conic/production/measurements
+
+user conic-mock
+topic write conic/test/measurements

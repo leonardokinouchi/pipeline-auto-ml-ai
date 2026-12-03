@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "conic-pipeline"
+version = "1.0.0"
+description = "Pipeline de monitoramento ambiental com ESP32 e BMP280"
+requires-python = ">=3.12"
+dependencies = ["pandas>=2.2,<4", "scikit-learn>=1.6,<2", "streamlit>=1.45,<2", "paho-mqtt>=2.1,<3", "plotly>=6,<7", "joblib>=1.4,<2", "psutil>=6,<8"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+conic = "conic.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["conic*"]
